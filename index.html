@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+Idea: Two brothers, one joint. Their own shop photo is cut in two like a box joint, a brother in each half, and it slides together until the line is gone. Then they tell you what they do not do.
+Motion verb: join. Halves slide together; every edge between two parts of the page is cut with the same square fingers.
+Signature moment: the two boards line up, the fingers push home, and the photograph is whole again with no line in it.
+Material: the shop photo of Brian and Greg (2361 wide), the bench photo (2684 wide), and small phone photos of their own jobs shown at true size.
+Helps the business: sorts "do you do that?" before the phone rings. The visitor ticks the job, sees what is theirs and what goes to a local they recommend, and the list becomes the first line of the message.
+Fonts: Crete Round for headings, Sen for reading.
+Color: shop dark for depth, sawdust gold for the wood, tool-bag red only for actions, kitchen white for reading.
+Palette: shop oklch(0.2 0.012 60), dust oklch(0.85 0.09 82), edge oklch(0.7 0.095 68), red oklch(0.49 0.18 27), white oklch(0.98 0.004 230)
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Columbia Home Repair &amp; Remodel | Kitchens, baths, decks and repairs in Wenatchee</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Brothers Brian and Greg Voth remodel kitchens and bathrooms, build decks and handle small repairs around Wenatchee. See if your job is one for them.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1a1512">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Columbia Home Repair &amp; Remodel">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-columbiahome/">
+<meta property="og:title" content="Two brothers. No shortcuts. Columbia Home Repair &amp; Remodel">
+<meta property="og:description" content="Kitchens, bathrooms, decks and small repairs around Wenatchee, by brothers Brian and Greg Voth.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-columbiahome/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brothers Brian and Greg Voth in one photo, cut in two like a wood joint and sliding together">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Two brothers. No shortcuts. Columbia Home Repair &amp; Remodel">
+<meta name="twitter:description" content="Kitchens, bathrooms, decks and small repairs around Wenatchee, by brothers Brian and Greg Voth.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-columbiahome/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crete+Round&amp;family=Sen:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="assets/base.css">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='cine'</script>
+<style>
+/* opening */
+#top{--nav:4.25rem;--band:16.5rem;--S:calc(100svh - var(--nav) - var(--band));--W:max(100vw,min(calc(var(--S)*1.4225),142.9vw));--H:calc(var(--W)*.7031);--L:min(0px,calc(50vw - var(--W)*.483));position:relative;padding:0;background:var(--dust)}
+.scene{position:relative;height:100svh;min-height:34rem;overflow:clip;background:var(--dust)}
+.half,.whole{position:absolute;left:var(--L);top:var(--nav);width:var(--W);height:var(--H)}
+.half{display:none;will-change:transform}
+.half img,.whole img{display:block;width:100%;height:100%;object-fit:cover}
+.half .ply,.half .pic{position:absolute;inset:0}
+.half .ply{will-change:transform;background:repeating-linear-gradient(0deg,oklch(.74 .095 72) 0 3px,oklch(.56 .085 58) 3px 6px)}
+.hl .ply,.hl .pic{clip-path:polygon(0 0,53.3% 0,53.3% 12.5%,43.3% 12.5%,43.3% 25%,53.3% 25%,53.3% 37.5%,43.3% 37.5%,43.3% 50%,53.3% 50%,53.3% 62.5%,43.3% 62.5%,43.3% 75%,53.3% 75%,53.3% 87.5%,43.3% 87.5%,43.3% 100%,0 100%)}
+.hr .ply,.hr .pic{clip-path:polygon(100% 0,53.3% 0,53.3% 12.5%,43.3% 12.5%,43.3% 25%,53.3% 25%,53.3% 37.5%,43.3% 37.5%,43.3% 50%,53.3% 50%,53.3% 62.5%,43.3% 62.5%,43.3% 75%,53.3% 75%,53.3% 87.5%,43.3% 87.5%,43.3% 100%,100% 100%)}
+.band{position:absolute;z-index:4;left:0;right:0;bottom:0;height:var(--band);background:var(--dust);padding:1.5rem var(--pad) 0;display:flex;flex-direction:column;gap:1.1rem}
+h1{font-size:min(6.95vw,8.6rem);line-height:1;letter-spacing:-.025em;display:flex;justify-content:center;gap:.27em;white-space:nowrap}
+h1 span{display:block}
+.cine h1{justify-content:space-between}
+.who{display:flex;justify-content:space-between;align-items:center;gap:2rem}
+.who p{max-width:35rem;font-size:1.1875rem;line-height:1.45}
+.acts{display:flex;gap:.75rem;flex-wrap:wrap}.who .acts{flex-wrap:nowrap}
+.creed{position:absolute;z-index:3;font-family:var(--head);color:var(--white);left:calc(var(--L) + var(--W)*.405);width:calc(var(--W)*.155);top:calc(var(--nav) + var(--S)*.24);font-size:clamp(1.05rem,1.9vw,2.3rem);line-height:1.22;text-wrap:balance;text-align:center}
+.cine #top{height:300svh}
+.cine .scene{position:sticky;top:0}
+.cine .half{display:block}
+.cine .whole{z-index:2;visibility:hidden}
+.cine .creed{visibility:hidden}
+.cine .hl{transform:translate(-9vw,-7svh) rotate(-1.6deg)}.cine .hr{transform:translate(9vw,8svh) rotate(1.3deg)}
+@media(min-width:769px) and (orientation:portrait){#top{--W:128vw;--H:calc(128vw*.7031);--S:var(--H);--band:max(16.5rem,calc(100svh - var(--nav) - var(--H)))}.band{padding-top:2rem;gap:1.6rem}h1{font-size:7.3vw}}
+@media(max-width:768px){
+#top{--nav:3.75rem;--band:19rem}
+.band{padding-top:.9rem;gap:.8rem}
+h1{display:block;font-size:min(14.2vw,5.6rem);line-height:.98}
+.who{display:block}.who p{font-size:1.0625rem;line-height:1.4;max-width:30rem}
+.acts{margin-top:1rem;flex-wrap:nowrap}.acts .btn{flex:1 1 auto;padding-inline:.8rem}
+.barred .band .acts{visibility:hidden}
+.creed{left:var(--pad);right:var(--pad);width:auto;top:calc(var(--nav) + var(--H) + .8rem);color:var(--ink);font-size:min(6vw,2rem);text-align:left;line-height:1.15}
+.cine .hl{transform:translate(28px,0) scale(1.25);transform-origin:0 0}.cine .hr{transform:translate(-150px,31svh) scale(1.25);transform-origin:0 0}
+}
+@media(max-width:768px) and (max-height:760px){.creed{display:none}}
+
+/* is this a job for us */
+#fit{padding-top:clamp(4rem,8vw,7.5rem)}
+.lead{max-width:36rem;margin-top:.9rem;font-size:1.1875rem}
+.boards{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);margin-top:2.25rem}
+.board{position:relative;padding:clamp(1.25rem,2.6vw,2.5rem)}
+.board h3{font-size:clamp(1.7rem,2.8vw,2.6rem)}
+.ours{background:var(--dust)}
+.not{background:var(--shop);color:var(--white);padding-left:clamp(2.2rem,4.4vw,4.5rem)}
+.not::before{content:"";position:absolute;top:0;bottom:0;left:0;width:clamp(20px,2.4vw,36px);background:repeating-linear-gradient(180deg,var(--dust) 0 3rem,transparent 3rem 6rem)}
+.board p{margin-top:.5rem;max-width:30rem}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1.5rem;margin-top:1.1rem;list-style:none}
+.not .picks{grid-template-columns:1fr}
+.picks label{position:relative;display:flex;align-items:center;min-height:3rem;padding-left:2.2rem;cursor:pointer;font-weight:500;line-height:1.2}
+.picks input{appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;color:inherit;cursor:pointer}
+.picks input::before{content:"";position:absolute;left:0;top:50%;width:1.45rem;height:1.45rem;margin-top:-.725rem;border:2px solid currentColor}
+.picks input::after{content:"";position:absolute;left:.325rem;top:50%;width:.8rem;height:.42rem;margin-top:-.33rem;border:solid var(--white);border-width:0 0 3px 3px;transform:rotate(-45deg) scale(0);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.picks input:checked::before{background:var(--red);border-color:var(--red)}
+.picks input:checked::after{transform:rotate(-45deg) scale(1)}
+.not .picks input:checked::before{background:var(--white);border-color:var(--white)}
+.not .picks input:checked::after{border-color:var(--shop)}
+@media(hover:hover){.picks label:hover{text-decoration:underline;text-underline-offset:.25em}}
+.answer{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:2rem;align-items:end;margin-top:1.75rem}
+.verdict{font-family:var(--head);font-size:clamp(2.1rem,5vw,4.25rem);line-height:1.02;letter-spacing:-.02em}
+.note{margin-top:.7rem;max-width:42rem;font-size:1.125rem}
+.answer .acts{justify-content:flex-start}
+
+/* work */
+#work{background:var(--shop);color:var(--white)}
+.pairs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(2.5rem,5vw,4.5rem) 2rem;margin-top:2.5rem;align-items:start}
+.pair{grid-column:span 6}
+.pair.lead-pair{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1000px) minmax(14rem,1fr);gap:2rem;align-items:end}
+.joined{position:relative;overflow:clip;display:grid;grid-template-columns:1fr 1fr;max-width:1000px;--d:32px}
+.joined img{display:block;width:100%;height:100%;object-fit:cover}
+.joined>*{position:relative;aspect-ratio:4/3;overflow:hidden}
+.joined>:first-child{margin-right:calc(var(--d)*-1)}
+.joined>:nth-child(2){margin-left:calc(var(--d)*-1);clip-path:polygon(calc(var(--d)*2) 0,100% 0,100% 100%,0 100%,0 75%,calc(var(--d)*2) 75%,calc(var(--d)*2) 50%,0 50%,0 25%,calc(var(--d)*2) 25%)}
+.joined>picture:nth-child(2){z-index:2}
+.joined::before,.joined::after{content:"";position:absolute;z-index:1;top:0;bottom:0;right:0;width:calc(50% + var(--d));background:var(--dust);clip-path:polygon(calc(var(--d)*2) 0,100% 0,100% 100%,0 100%,0 75%,calc(var(--d)*2) 75%,calc(var(--d)*2) 50%,0 50%,0 25%,calc(var(--d)*2) 25%);transform:translate(-5px,-5px)}.joined::after{transform:translate(-5px,5px)}
+.joined.tall{max-width:498px}.tall>*{aspect-ratio:3/4}
+.tag{position:absolute;z-index:3;bottom:0;padding:.35rem .8rem;background:var(--shop);font-weight:700;aspect-ratio:auto;margin:0}.tag.r{right:0}
+.wrap{position:relative;max-width:1000px}
+.cap h3{font-size:clamp(1.5rem,2.3vw,2.1rem)}
+.cap p{margin:.5rem 0 .4rem;max-width:32rem}
+.pair:not(.big) .cap{margin-top:1.1rem}
+
+/* said */
+#said{background:var(--red);color:var(--white);padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#said figure{position:relative;min-height:min(46rem,92svh)}
+#said img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.words{position:relative;padding:clamp(3rem,7vw,7rem) var(--pad) clamp(3rem,7vw,7rem) clamp(2.5rem,6vw,6rem);display:flex;flex-direction:column;justify-content:center}
+.words::before{content:"";position:absolute;right:100%;top:0;bottom:0;width:clamp(28px,4vw,60px);background:repeating-linear-gradient(180deg,var(--red) 0 4rem,transparent 4rem 8rem)}
+.words blockquote p:first-child{font-family:var(--head);font-size:clamp(2.2rem,4.5vw,4.2rem);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.words blockquote p+p{margin-top:1.4rem;font-size:1.1875rem;max-width:34rem}
+.words .by{margin-top:1.4rem;font-weight:700}
+
+/* questions */
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(2rem,6vw,6rem)}
+.ask dl{margin-top:1.6rem;display:grid;gap:1rem;max-width:28rem}
+.ask dt{font-weight:700}
+.reads{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;list-style:none}
+
+@media(max-width:900px){.picks{grid-template-columns:repeat(2,minmax(0,1fr))}.pair.lead-pair{grid-template-columns:1fr;gap:1.1rem}}
+@media(max-width:768px){
+.boards{grid-template-columns:1fr;margin-inline:calc(var(--pad)*-1);margin-top:1.5rem}
+.picks{gap:0 .8rem;margin-top:.6rem}.picks label{min-height:2.8rem;font-size:1rem;padding-left:2rem}
+.not{padding:2.6rem var(--pad) 1.4rem}.not .picks{grid-template-columns:repeat(2,minmax(0,1fr))}
+.not::before{width:auto;height:20px;right:0;bottom:auto;background:repeating-linear-gradient(90deg,var(--dust) 0 2.5rem,transparent 2.5rem 5rem)}
+.board{padding-inline:var(--pad)}
+.answer{grid-template-columns:1fr;gap:1.1rem;margin-top:1.4rem}
+.pairs{display:block;margin-top:1.5rem}.pair+.pair{margin-top:2.4rem}
+.joined{--d:16px;max-width:none}.joined:not(.wrap *),.wrap{margin-inline:calc(var(--pad)*-1)}.tag{left:0;padding-left:var(--pad)}.tag.r{left:auto;padding:.35rem var(--pad) .35rem .8rem}.joined>*,.tall>*{aspect-ratio:3/4}
+#said{grid-template-columns:1fr}#said figure{min-height:0;aspect-ratio:1/.92}
+.words{padding:2.2rem var(--pad) 3.4rem}
+.words::before{right:0;left:0;top:auto;bottom:100%;width:auto;height:24px;background:repeating-linear-gradient(90deg,var(--red) 0 2.5rem,transparent 2.5rem 5rem)}
+.words blockquote p+p{font-size:1.0625rem;margin-top:1rem}
+.ask{grid-template-columns:1fr;gap:1.8rem}
+}
+</style>
+<link rel="canonical" href="https://foresight-productions.github.io/fp-demo-columbiahome/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","LocalBusiness","GeneralContractor"],"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business","name":"Columbia Home Repair & Remodel","description":"Brothers Brian and Greg Voth remodel kitchens and bathrooms, build decks and handle small repairs around Wenatchee. See if your job is one for them.","url":"https://www.columbiahomerandr.com/","telephone":"+1-509-630-3192","email":"columbiahomerandr@gmail.com","image":"https://foresight-productions.github.io/fp-demo-columbiahome/assets/og.jpg","foundingDate":"2017","areaServed":[{"@type":"City","name":"Wenatchee","geo":{"@type":"GeoCoordinates","latitude":47.4235,"longitude":-120.3103}},"East Wenatchee","Rock Island","Orondo","Monitor","Cashmere"],"sameAs":["https://www.facebook.com/people/Columbia-Home-Repair-Remodel/61560383648775/"],"employee":[{"@type":"Person","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#person-1","name":"Brian Voth","jobTitle":"Owner"},{"@type":"Person","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#person-2","name":"Greg Voth","jobTitle":"Owner"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-1"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-2"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-3"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-4"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-5"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-6"}}]},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-1","name":"Kitchen remodeling","description":"Cabinets, countertops, backsplash, flooring and trim, from one part of the kitchen to the whole room.","url":"https://foresight-productions.github.io/fp-demo-columbiahome/kitchens/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-2","name":"Bathroom remodeling and tile showers","description":"Tile showers, tub surrounds, vanities, floors and full bathroom remodels.","url":"https://foresight-productions.github.io/fp-demo-columbiahome/bathrooms/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-3","name":"Decks","description":"Deck repairs, rebuilds and new decks.","url":"https://foresight-productions.github.io/fp-demo-columbiahome/decks-and-trim/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-4","name":"Finish carpentry","description":"Trim, crown molding, baseboards, built-ins and custom cabinetry.","url":"https://foresight-productions.github.io/fp-demo-columbiahome/decks-and-trim/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-5","name":"Minor home repairs","description":"Small jobs such as squeaky doors, drywall patches and tile replacement.","url":"https://foresight-productions.github.io/fp-demo-columbiahome/repairs-and-paint/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#service-6","name":"Drywall repair and painting","description":"Wall and ceiling repair, then interior or exterior paint.","url":"https://foresight-productions.github.io/fp-demo-columbiahome/repairs-and-paint/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"WebSite","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#website","url":"https://foresight-productions.github.io/fp-demo-columbiahome/","name":"Columbia Home Repair & Remodel","publisher":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"WebPage","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#page","url":"https://foresight-productions.github.io/fp-demo-columbiahome/","name":"Columbia Home Repair & Remodel | Kitchens, baths, decks and repairs in Wenatchee","description":"Brothers Brian and Greg Voth remodel kitchens and bathrooms, build decks and handle small repairs around Wenatchee. See if your job is one for them.","isPartOf":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#website"},"about":{"@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#business"}},{"@type":"FAQPage","@id":"https://foresight-productions.github.io/fp-demo-columbiahome/#questions","mainEntity":[{"@type":"Question","name":"Is my job too small?","acceptedAnswer":{"@type":"Answer","text":"No. We do large and small home projects, down to squeaky doors and drywall patches. Small jobs get the same skill and attention as the big ones."}},{"@type":"Question","name":"What if my remodel needs a plumber or an electrician?","acceptedAnswer":{"@type":"Answer","text":"We don’t handle plumbing, electrical, HVAC or concrete work. We are happy to recommend trusted local contractors for those parts."}},{"@type":"Question","name":"Can you change a faucet, a sink or a light?","acceptedAnswer":{"@type":"Answer","text":"Call and ask. It depends on what is behind the wall. If it turns into plumbing or electrical work, we will point you to someone local."}},{"@type":"Question","name":"Do you fix old decks or only build new ones?","acceptedAnswer":{"@type":"Answer","text":"Both. We repair decks, rebuild them and build new ones."}},{"@type":"Question","name":"What should I send you first?","acceptedAnswer":{"@type":"Answer","text":"What you want done, your address, when you would like to start, and the budget you have in mind. A rough answer to each is enough to start talking."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#fit">Skip to the jobs</a>
+<nav id="nav" aria-label="Main">
+<a class="brand" href="#top">Columbia Home <span>Repair &amp; Remodel</span></a>
+<div class="nav-links" id="menu"><a href="#fit">Is it a job for us?</a><a href="#work">Our work</a><a href="about/">Brian and Greg</a><a href="#contact">Send your list</a><a class="call" href="tel:+15096303192">(509) 630-3192</a></div>
+<button class="nav-toggle" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</nav>
+<main id="main">
+<section id="top" aria-label="Columbia Home Repair and Remodel">
+<div class="scene">
+<div class="half hl" aria-hidden="true"><div class="ply"></div><div class="pic"><picture><source type="image/avif" srcset="assets/brothers-800.avif 800w, assets/brothers-1200.avif 1200w, assets/brothers-1700.avif 1700w, assets/brothers-2300.avif 2300w" sizes="(max-width:768px) 143vw, (orientation:portrait) 128vw, 100vw"><img src="assets/brothers-1700.webp" width="2300" height="1617" alt=""></picture></div></div>
+<div class="half hr" aria-hidden="true"><div class="ply"></div><div class="pic"><picture><source type="image/avif" srcset="assets/brothers-800.avif 800w, assets/brothers-1200.avif 1200w, assets/brothers-1700.avif 1700w, assets/brothers-2300.avif 2300w" sizes="(max-width:768px) 143vw, (orientation:portrait) 128vw, 100vw"><img src="assets/brothers-1700.webp" width="2300" height="1617" alt=""></picture></div></div>
+<div class="whole"><picture><source type="image/avif" srcset="assets/brothers-800.avif 800w, assets/brothers-1200.avif 1200w, assets/brothers-1700.avif 1700w, assets/brothers-2300.avif 2300w" sizes="(max-width:768px) 143vw, (orientation:portrait) 128vw, 100vw"><img src="assets/brothers-1700.webp" width="2300" height="1617" fetchpriority="high" alt="Brothers Brian and Greg Voth side by side in the doorway of their tool trailer"></picture></div>
+<p class="creed">Quality work, no shortcuts, and a handshake you can trust.</p>
+<div class="band"><h1><span class="a">Two brothers.</span> <span class="b">No shortcuts.</span></h1>
+<div class="who"><p>Brian and Greg Voth remodel kitchens and bathrooms, build decks and fix the small stuff around Wenatchee.</p><div class="acts"><a class="btn" href="#fit">Is it a job for us?</a><a class="btn line" href="tel:+15096303192">Call us</a></div></div></div>
+</div>
+</section>
+
+<section id="fit" class="teeth white">
+<h2>Is this a job for us?</h2>
+<p class="lead">Tick what your project needs. You will see what we do, what we don’t, and what to tell us.</p>
+<div id="picker" role="group" aria-label="What your project needs">
+<div class="boards">
+<div class="board ours"><h3>We do this</h3>
+<ul class="picks">
+<li><label><input type="checkbox" value="a whole kitchen">Whole kitchen</label></li>
+<li><label><input type="checkbox" value="a whole bathroom">Whole bathroom</label></li>
+<li><label><input type="checkbox" value="a deck">Deck</label></li>
+<li><label><input type="checkbox" value="cabinets">Cabinets</label></li>
+<li><label><input type="checkbox" value="countertops">Countertops</label></li>
+<li><label><input type="checkbox" value="a backsplash">Backsplash</label></li>
+<li><label><input type="checkbox" value="a tile shower">Tile shower</label></li>
+<li><label><input type="checkbox" value="a vanity">Vanity</label></li>
+<li><label><input type="checkbox" value="trim or molding">Trim, molding</label></li>
+<li><label><input type="checkbox" value="built-ins">Built-ins</label></li>
+<li><label><input type="checkbox" value="drywall repair">Drywall repair</label></li>
+<li><label><input type="checkbox" value="painting">Painting</label></li>
+<li><label><input type="checkbox" value="a squeaky door">Squeaky door</label></li>
+<li><label><input type="checkbox" value="a small repair">Small repair</label></li>
+</ul></div>
+<div class="board not"><h3>We don’t do this</h3>
+<ul class="picks">
+<li><label><input type="checkbox" data-no value="plumbing">Plumbing</label></li>
+<li><label><input type="checkbox" data-no value="electrical">Electrical</label></li>
+<li><label><input type="checkbox" data-no value="HVAC">HVAC</label></li>
+<li><label><input type="checkbox" data-no value="concrete">Concrete</label></li>
+</ul>
+<p>We’re happy to recommend trusted local contractors.</p></div>
+</div>
+<div class="answer"><div aria-live="polite"><p class="verdict">Tick a box or two.</p><p class="note">Large projects and small ones are both fine. If your job isn’t on either board, call and ask.</p></div>
+<div class="acts"><a class="btn" id="use" href="#contact">Send us your list</a><a class="btn line" href="tel:+15096303192">(509) 630-3192</a></div></div>
+</div>
+</section>
+
+<section id="work" class="teeth">
+<h2>What we’ve put together.</h2>
+<div class="pairs">
+<article class="pair lead-pair"><div class="wrap"><div class="joined"><picture><source type="image/avif" srcset="assets/p29.avif"><img src="assets/p29.webp" width="500" height="375" loading="lazy" decoding="async" style="object-position:22% 50%" alt="Before: black lower cabinets and a refrigerator standing in the opening to the kitchen"></picture><picture><source type="image/avif" srcset="assets/p28.avif"><img src="assets/p28.webp" width="500" height="375" loading="lazy" decoding="async" style="object-position:16% 50%" alt="After: pale cabinets, dark counters and a tall glass-front cabinet under the same black beam"></picture></div><span class="tag">Before</span><span class="tag r">After</span></div>
+<div class="cap"><h3>Cascade Kitchen</h3><p>Same black beam, new kitchen. The refrigerator came out of the opening and the dishes got a home.</p><a class="more" href="kitchens/">Kitchens we remodel</a></div></article>
+<article class="pair"><div class="joined"><picture><source type="image/avif" srcset="assets/p37.avif"><img src="assets/p37.webp" width="500" height="375" loading="lazy" decoding="async" style="object-position:36% 50%" alt="Gray deck boards, black metal railing and steps down to the yard"></picture><picture><source type="image/avif" srcset="assets/p36.avif"><img src="assets/p36.webp" width="500" height="375" loading="lazy" decoding="async" style="object-position:70% 50%" alt="The same deck looking along the boards beside the house"></picture></div>
+<div class="cap"><h3>Sunset Deck</h3><p>Gray boards, black railing, and steps down to the yard.</p><a class="more" href="decks-and-trim/">Decks and finish carpentry</a></div></article>
+<article class="pair"><div class="joined tall"><picture><source type="image/avif" srcset="assets/p39.avif"><img src="assets/p39.webp" width="281" height="375" loading="lazy" decoding="async" alt="Walk-in tile shower with a rain head, hand shower, grab bar and bench"></picture><picture><source type="image/avif" srcset="assets/p40.avif"><img src="assets/p40.webp" width="281" height="375" loading="lazy" decoding="async" alt="The same shower from the other side, with its frosted window"></picture></div>
+<div class="cap"><h3>Tanda Shower</h3><p>Stone-look tile up every wall, a bench, and a bar to hold on to.</p><a class="more" href="bathrooms/">Bathrooms and tile showers</a></div></article>
+</div>
+</section>
+
+<section id="said" aria-label="What a client said">
+<figure><picture><source type="image/avif" srcset="assets/shop-800.avif 800w, assets/shop-1200.avif 1200w, assets/shop-1500.avif 1500w" sizes="(max-width:768px) 100vw, 52vw"><img src="assets/shop-1200.webp" width="1500" height="1504" loading="lazy" decoding="async" alt="Brian and Greg at the workbench with clamps and a tool bag"></picture></figure>
+<div class="words"><blockquote><p>“They were on time and on budget.”</p><p>“Every instance that they ran into they brought to my attention immediately so that I could make an informed decision.”</p><p>“I cannot express the gratitude I have towards these two men who did a phenomenal job on our bathroom.”</p></blockquote><p class="by">Wendy M., from the review on our website</p></div>
+</section>
+
+<section id="ask" class="white">
+<div class="ask"><div><h2>Good to know.</h2>
+<dl><div><dt>Where we work</dt><dd>Wenatchee, East Wenatchee, Rock Island, Orondo, Monitor and Cashmere</dd></div><div><dt>Who you get</dt><dd>Two brothers who own the company and have lived in the Wenatchee Valley all their lives. In business since 2017.</dd></div><div><dt>On paper</dt><dd>Licensed and bonded</dd></div></dl>
+<ul class="reads"><li><a class="more" href="kitchens/">Kitchens</a></li><li><a class="more" href="bathrooms/">Bathrooms</a></li><li><a class="more" href="decks-and-trim/">Decks and trim</a></li><li><a class="more" href="repairs-and-paint/">Repairs and paint</a></li><li><a class="more" href="about/">About us</a></li></ul></div>
+<div class="qs">
+<details class="qa"><summary>Is my job too small?</summary><p>No. We do large and small home projects, down to squeaky doors and drywall patches. Small jobs get the same skill and attention as the big ones.</p></details>
+<details class="qa"><summary>What if my remodel needs a plumber or an electrician?</summary><p>We don’t handle plumbing, electrical, HVAC or concrete work. We are happy to recommend trusted local contractors for those parts.</p></details>
+<details class="qa"><summary>Can you change a faucet, a sink or a light?</summary><p>Call and ask. It depends on what is behind the wall. If it turns into plumbing or electrical work, we will point you to someone local.</p></details>
+<details class="qa"><summary>Do you fix old decks or only build new ones?</summary><p>Both. We repair decks, rebuild them and build new ones.</p></details>
+<details class="qa"><summary>What should I send you first?</summary><p>What you want done, your address, when you would like to start, and the budget you have in mind. A rough answer to each is enough to start talking.</p></details>
+</div></div>
+</section>
+</main>
+
+<section id="contact" class="teeth" aria-labelledby="shake">
+<div class="deal"><div class="deal-a"><h2 id="shake">Let’s shake on it.</h2>
+<p>Tell us what needs doing. Brian or Greg will take it from there.</p>
+<p><a class="more" href="mailto:columbiahomerandr@gmail.com">columbiahomerandr@gmail.com</a></p>
+<p>Wenatchee, Washington, and the towns around it</p></div>
+<form id="msg" class="deal-b" novalidate>
+<label for="name">Your name</label><input id="name" name="name" autocomplete="name">
+<label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+<label for="job">What needs doing</label><textarea id="job" name="job" rows="5" placeholder="The job, your address, when you’d like to start"></textarea>
+<button class="btn" type="submit">Send it to Brian and Greg</button>
+<p class="sent" role="status"></p>
+</form></div>
+<a class="big" href="tel:+15096303192">(509) 630-3192</a>
+<footer><img src="assets/logo.webp" width="307" height="231" loading="lazy" alt="Columbia Home Repair and Remodel logo"><div class="footer-links"><a href="#top">Back to the start</a><a href="about/">About us</a><a href="https://www.facebook.com/people/Columbia-Home-Repair-Remodel/61560383648775/">Facebook</a></div><p>Columbia Home Repair and Remodel LLC</p></footer>
+</section>
+<div class="bar" role="group" aria-label="Quick actions"><a href="tel:+15096303192">Call (509) 630-3192</a><a href="#contact">Send your list</a></div>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script defer src="assets/site.js"></script>
+</body>
+</html>
